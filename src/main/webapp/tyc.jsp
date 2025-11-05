@@ -1,19 +1,15 @@
+<%@page contentType="text/html" pageEncoding="UTF-8"%>
 <!DOCTYPE html>
 <html>
     <head>
         <title>Terminos y condiciones - Nebula</title>
         <meta charset="UTF-8">
-        <nav>
-            <a href="./index.html">
-                <img src="/imgs/nebula-03.svg" height="80px">
-            </a>
-            <ul>
-                <li><a href="./about.html">Nosotros</a></li>
-                <li><a href="./comunidad.html">Comunidad</a></li>
-                <li><a href="./registro.html">Registrate</a></li>
-
-            </ul>
-        </nav>
+        <link rel="stylesheet" href="${pageContext.request.contextPath}/styles/styles.css">
+    </head>
+    <body>
+        
+        <%@ include file="/WEB-INF/fragments/navbar.jspf" %>
+        
         <header>
             <h1>Terminos y condiciones</h1>
             <ol>
@@ -25,5 +21,11 @@
                 <li> jfsnhdjfhsc wfbc sf sdv fgf gf wer fwerwewf wf sdv dg sdg rtyetr ergdfgdgbgfgh dgfsfwer</li>
             </ol>
         </header>
-    </head>
+        
+        <main>
+        </main>
+        
+        <%@ include file="/WEB-INF/fragments/footer.jspf" %>
+        
+    </body>
 </html>

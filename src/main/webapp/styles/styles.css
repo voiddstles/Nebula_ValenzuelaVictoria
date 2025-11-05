@@ -1,0 +1,310 @@
+@import url('./global.css');
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&display=swap');
+
+:root {
+    --bg-color-dark: #131200;
+    --text-color-dark-theme: #EDF2F4;
+    --links-color-dark: #EFBDEB;
+    --nav-links: #8D3FD1;
+    --highlight-yellow: #EDF67D;
+    --page-background: #293445;
+    --card-background: #344e6f;
+    --header-box-bg: #000000;
+    --input-background: #FFFFFF;
+    --input-text-color: #333333;
+    --text-color-light: #FFFFFF;
+    --help-text-color: #A0AEC0;
+    --table-header-bg: #3E5577;
+    --table-row-bg: #4B6A9C;
+    --table-border-color: #FFFFFF;
+    --lavender-text: #8D91C7;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    margin: 0;
+}
+
+body:not(.page-registration-community) {
+    background-color: var(--bg-color-dark);
+    color: var(--text-color-dark-theme);
+}
+
+a {
+    color: var(--links-color-dark);
+    text-decoration: none;
+}
+
+nav {
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(19, 18, 0, 0.8);
+    width: 100%;
+    position: relative;
+    z-index: 10;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a.logo img {
+    height: 70px;
+    vertical-align: middle;
+}
+
+nav ul a {
+    font-family: "Alan Sans", sans-serif;
+    color: var(--nav-links);
+    font-weight: 600;
+}
+
+header {
+    position: relative;
+}
+
+header img {
+    width: 100%;
+    height: 85vh;
+    object-fit: cover;
+}
+
+header h1 {
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: "Alan Sans", sans-serif;
+    width: 90%;
+    text-align: center;
+    font-size: 3rem;
+    color: var(--text-color-light);
+    z-index: 5;
+    white-space: nowrap;
+}
+
+header span {
+    font-style: italic;
+    font-weight: 500;
+    color: var(--highlight-yellow);
+}
+
+#news {
+    margin-top: 30px;
+    padding: 20px;
+}
+
+article {
+    width: 30%;
+    min-width: 270px;
+    padding: 10px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+article img {
+    display: block;
+    margin: auto;
+    width: 80%;
+    max-width: 300px;
+    object-fit: cover;
+    aspect-ratio: 1 / 1;
+    object-position: top;
+}
+
+body.page-registration-community {
+    background-color: var(--page-background);
+    color: var(--text-color-light);
+}
+
+.page-registration-community header h1 {
+    position: static;
+    transform: none;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 0;
+    color: var(--text-color-light);
+}
+
+.form-container, .table-container {
+    max-width: 600px;
+    margin: 20px auto 40px auto;
+    background-color: var(--card-background);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.form-container {
+    border: 10px solid black;
+}
+
+.table-container {
+    max-width: 700px;
+    padding: 0;
+    border: 2px solid #5A79A5;
+    background-color: transparent;
+    overflow: hidden;
+}
+
+.form-header, .form-actions {
+    background-color: var(--header-box-bg);
+    padding: 12px 15px;
+    border-radius: 6px;
+    text-align: left;
+}
+
+.form-header {
+    margin-bottom: 20px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: flex-start;
+    margin-top: 15px;
+}
+
+.form-header h3 {
+    font-size: 1.6rem;
+    margin-bottom: 2px;
+}
+
+.form-header p {
+    font-size: 1.1rem;
+    color: var(--help-text-color);
+    margin-bottom: 0;
+}
+
+.form-group {
+    margin-bottom: 4px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 2px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--text-color-light);
+}
+
+.form-group input:not([type="radio"]):not([type="checkbox"]),
+.form-group select {
+    width: 100%;
+    padding: 6px 8px;
+    border: 1px solid #ccc;
+    border-radius: 0;
+    background-color: var(--input-background);
+    color: var(--input-text-color);
+    font-size: 1.2rem;
+    font-family: 'Quicksand', sans-serif;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+    box-sizing: border-box;
+}
+
+.form-group input:focus:not([type="radio"]):not([type="checkbox"]),
+.form-group select:focus {
+    outline: none;
+    background-color: var(--highlight-yellow);
+    border-color: var(--highlight-yellow);
+}
+
+.help-text {
+    display: none;
+}
+
+.radio-group, .checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    flex-grow: 0;
+    width: auto;
+    min-width: 90px;
+}
+
+.btn-primary, .btn-secondary {
+    background-color: var(--input-background);
+    color: var(--input-text-color);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px 10px;
+    text-align: center;
+    vertical-align: middle;
+    border: 1px solid var(--table-border-color);
+    word-break: break-all;
+}
+
+thead th {
+    background-color: var(--table-header-bg);
+    font-family: Arial, sans-serif;
+    font-size: 1.2rem;
+    color: var(--lavender-text);
+    white-space: nowrap;
+    text-transform: capitalize;
+}
+
+tbody tr {
+    background-color: var(--table-row-bg);
+}
+
+td:first-child {
+    text-align: left;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-info img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user-info div {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-info strong {
+    font-size: 1.4rem;
+}
+
+.user-email {
+    font-size: 1.2rem;
+    color: var(--lavender-text);
+    text-decoration: underline;
+}
+
+.status {
+    background-color: transparent;
+    color: var(--text-color-light);
+    font-size: 1.4rem;
+}

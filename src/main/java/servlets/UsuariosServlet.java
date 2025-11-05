@@ -52,7 +52,7 @@ public class UsuariosServlet extends HttpServlet {
         String message = String.format("Bienvenido %s!", nombre);
         response.setContentType("application/json;charset=UTF-8");
         try(PrintWriter out = response.getWriter()){
-            // Corregido para que el JSON tenga comillas en el mensaje
+
             out.println("{ \"mensaje\": \"" + message + "\" }");
         }
     }
@@ -69,7 +69,7 @@ public class UsuariosServlet extends HttpServlet {
         String fechaNacimiento = request.getParameter("txt_dob");
         String terminos = request.getParameter("chk_tyc");
         
-        // Se agrega verificación de que terminos no sea null para evitar NullPointerException
+       
         if(terminos != null && terminos.equalsIgnoreCase("aceptado")){
             String content = String.format(""
                                            + "Usuario registrado <br/>"
@@ -89,13 +89,10 @@ public class UsuariosServlet extends HttpServlet {
                 out.println("</head>");
                 out.println("<body>");
                 out.println("<h1>Usuario Registrado</h1>");
-                out.println(content);  // Imprimir el contenido con datos del usuario
+                out.println(content);  
                 out.println("</body>");
                 out.println("</html>");
             }
-        } else {
-            // Si no aceptó términos, no hacer nada o podrías añadir un mensaje de error aquí
-            processRequest(request, response);
         }
     }
 

@@ -1,0 +1,13 @@
+<footer>
+    <div>
+        Siguenos en nuestras redes:
+        <div>
+            <a href="https://www.instagram.com" target="_blank">Instagram</a>
+            <a href="https://www.facebook.com" target="_blank">Facebook</a>
+            <a href="https://www.twitter.com" target="_blank">Twitter</a>
+            <a href="https://www.tiktok.com" target="_blank">TikTok</a>
+        </div>
+    </div>
+    <p>Copyright Nebula 2025.</p>
+    <a href="${pageContext.request.contextPath}/tyc.jsp" target="_blank">Terminos y condiciones</a>
+</footer>

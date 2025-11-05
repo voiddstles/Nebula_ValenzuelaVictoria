@@ -1,0 +1,16 @@
+<nav>
+    <a class="logo" href="${pageContext.request.contextPath}/index.jsp">
+        <img src="${pageContext.request.contextPath}/imgs/nebula-03.svg" alt="Logo Nebula">
+    </a>
+    <ul>
+        <li>
+            <a href="${pageContext.request.contextPath}/about.jsp">Nosotros</a>
+        </li>
+        <li>
+            <a href="${pageContext.request.contextPath}/registro.jsp">Registrate</a>
+        </li>
+        <li>
+            <a href="${pageContext.request.contextPath}/comunidad.jsp">Comunidad</a>
+        </li>
+    </ul>
+</nav>
